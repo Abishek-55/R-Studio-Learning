@@ -1,23 +1,16 @@
-# subsetting
+# Subsetting
 
 # indexing
-
 x <- c("a", "b", "c", "c", "d", "e", "a")
 x[1]
 # [1] "a"
-x[2]
-# [1] "b"
 
+# Slicing
 
-
-# slicing
 x[1:4]
 # [1] "a" "b" "c" "c"
 
-x[4:6]
-# [1] "c" "d" "e"
-
-x[x > "a"]
+x[x > 'a']
 # [1] "b" "c" "c" "d" "e"
 
 u <- x > 'a'
