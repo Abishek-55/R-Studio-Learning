@@ -65,9 +65,3 @@ myplot(2,4)
 # function(..., file = "", sep = " ", fill = FALSE,
 #         labels = NULL, append = FALSE)
 
-
-
-
-
-
-
